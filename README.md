@@ -9,7 +9,3 @@ This repository is currently a placeholder. The module source currently contains
 ## Documentation
 
 When this module is implemented, command details should live in PowerShell help and generated documentation rather than being duplicated in this README.
-
-## Contributing
-
-Design feedback issues are welcome now. Please wait to open implementation pull requests until module development begins.
